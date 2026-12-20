@@ -4,7 +4,7 @@
 
  [ UPDATE OF DEC 20, 2026 ] 
  
- We’re excited to share that the redesign of the Fulmo Talk Series website is complete. Visit us at the same address—https://fulmotalkseries.live/—to explore our talks and resources. 
+ We’re excited to share that the redesign of the Fulmo Talk Series website is complete. Visit us at the same address — https://fulmotalkseries.live/ — to explore our talks and resources. 
  
  ~ 
  
