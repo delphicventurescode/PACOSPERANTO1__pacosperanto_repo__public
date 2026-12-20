@@ -21,5 +21,8 @@
  Por ajnaj demandoj, bonvolu kontakti nin ĉe: qwykrkuirado@gmail.com 
  
  [+]
+ [ THIRD UPDATE OF DEC 20, 2026 ] 
 
- 
+ Hello all, Our primary focus remains on building real, functional technology. Development of the Mensasperanto apps is ongoing, and we will hold strategy meetings in Q1 and Q2 2027 to define the roadmap for Mensasperanto and Pacosperanto, including app launch timelines. 
+
+ [+]
